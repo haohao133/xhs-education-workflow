@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书教育类内容研究与原创图文工作流"
+  short_description: "研究真实教育内容样本，形成原创选题并制作图文"
+  default_prompt: "使用 $xhs-research-to-cards 研究指定教育主题，核实样本、提出原创方向并制作完整图文。"
