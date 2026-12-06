@@ -1,0 +1,11 @@
+work/
+outputs/
+private/
+.env
+.env.*
+*cookie*
+*token*
+*.key
+*.pem
+__pycache__/
+.DS_Store
